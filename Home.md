@@ -27,3 +27,12 @@ C:
       return 0;
     }
 ```
+
+Java:
+```Java
+public class MyClass {
+  public static void main(String[] args) {
+    System.out.println("Hello World");
+  }
+} 
+```
